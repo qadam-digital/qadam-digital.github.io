@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <!-- Демо STANDARD портфолио Qadam Digital: вымышленная стоматология. Данные никуда не отправляются. noindex снимает tools/build-public.mjs вместе с сайтом, когда демо принято. -->
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f1ec">
+    <meta name="description" content="Perlamo — демонстрационный сайт вымышленной стоматологии: услуги, врачи и онлайн-запись на удобное время.">
+    <title>Perlamo — стоматология с онлайн-записью · демо</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%234a1730'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%23fff4ec'/%3E%3Ccircle cx='13.4' cy='13' r='2.4' fill='%23f2b8a2'/%3E%3C/svg%3E">
+    <link rel="preload" href="fonts/source-serif-4-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fonts/manrope-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="styles.css">
+    <script>document.documentElement.classList.add("js");</script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skip">Перейти к содержимому</a>
+    <header class="site-header">
+      <div class="header-inner wrap">
+        <a class="brand" href="#top" aria-label="Perlamo"><i aria-hidden="true"></i>perlamo</a>
+        <nav class="main-nav" aria-label="Основная навигация">
+          <a href="#services" data-i18n="navServices">Услуги</a>
+          <a href="#doctors" data-i18n="navDoctors">Врачи</a>
+          <a href="#clinic" data-i18n="navClinic">Сторона клиники</a>
+          <a href="#visit" data-i18n="navVisit">Как проходит визит</a>
+          <a href="#faq" data-i18n="navFaq">Вопросы</a>
+        </nav>
+        <div class="header-actions">
+          <button class="language-switch" type="button" aria-label="Переключить язык на казахский">ҚАЗ</button>
+          <a class="button button-wine header-cta" href="#booking" data-i18n="cta">Записаться</a>
+          <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Открыть меню"><span></span><span></span></button>
+        </div>
+      </div>
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Мобильная навигация" hidden>
+        <a href="#services" data-i18n="navServices">Услуги</a>
+        <a href="#doctors" data-i18n="navDoctors">Врачи</a>
+        <a href="#clinic" data-i18n="navClinic">Сторона клиники</a>
+          <a href="#visit" data-i18n="navVisit">Как проходит визит</a>
+        <a href="#faq" data-i18n="navFaq">Вопросы</a>
+        <a href="#booking" data-i18n="cta">Записаться</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero wrap" id="top" data-scene>
+        <div class="hero-copy">
+          <p class="demo-badge rise"><span class="demo-badge-tag" data-i18n="demoTag">ДЕМО</span><span data-i18n="demoText">Вымышленная клиника · проект портфолио Qadam Digital</span></p>
+          <h1 class="rise" style="--d:80ms" data-i18n="heroTitle">К стоматологу<br><em>без страха</em></h1>
+          <p class="hero-text rise" style="--d:160ms" data-i18n="heroText">Выберите услугу, врача и время прямо на сайте. Без звонков и ожидания ответа.</p>
+          <div class="hero-actions rise" style="--d:240ms">
+            <a class="button button-wine" href="#booking"><span data-i18n="heroCta">Выбрать время</span><span class="arr" aria-hidden="true">→</span></a>
+            <a class="text-link" href="#services" data-i18n="heroMore">Услуги и цены</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="art-bg" aria-hidden="true"></div>
+          <div class="art-layer" data-k="-0.1" aria-hidden="true"><i class="ring r1"></i><i class="ring r2"></i><i class="moon"></i></div>
+          <div class="art-layer" data-k="0.07" aria-hidden="true">
+            <svg class="tooth" viewBox="0 0 300 350" fill="none">
+              <defs>
+                <radialGradient id="pearl" cx=".36" cy=".2" r=".95"><stop offset="0" stop-color="#fffdfb"/><stop offset=".34" stop-color="#fdeee6"/><stop offset=".6" stop-color="#eed3d3"/><stop offset=".82" stop-color="#c8a9bd"/><stop offset="1" stop-color="#8f6a86"/></radialGradient>
+                <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#ffc9b2" stop-opacity=".9"/></linearGradient>
+                <filter id="soft" filterUnits="userSpaceOnUse" x="-40" y="-40" width="380" height="430"><feGaussianBlur stdDeviation="11"/></filter>
+                <path id="molar" d="M150 58C118 24 58 24 38 72c-18 44-2 88 14 124 13 30 15 66 25 106 7 28 31 30 39 2 8-30 9-68 34-68s26 38 34 68c8 28 32 26 39-2 10-40 12-76 25-106 16-36 32-80 14-124-20-48-80-48-112-14Z"/>
+                <clipPath id="tc"><use href="#molar"/></clipPath>
+              </defs>
+              <use href="#molar" fill="url(#pearl)"/>
+              <g clip-path="url(#tc)">
+                <path d="M150 58c10 18 12 34 6 52" stroke="#a97f98" stroke-width="10" stroke-linecap="round" filter="url(#soft)" opacity=".75"/>
+                <ellipse cx="92" cy="92" rx="30" ry="42" fill="#fff" filter="url(#soft)" transform="rotate(24 92 92)"/>
+                <ellipse cx="232" cy="190" rx="20" ry="90" fill="#ffb898" opacity=".65" filter="url(#soft)" transform="rotate(14 232 190)"/>
+                <ellipse cx="150" cy="262" rx="46" ry="30" fill="#6d3a58" opacity=".5" filter="url(#soft)"/>
+                <ellipse cx="84" cy="86" rx="9" ry="19" fill="#fff" transform="rotate(28 84 86)"/>
+                <use href="#molar" stroke="url(#rim)" stroke-width="5"/>
+              </g>
+            </svg>
+          </div>
+          <div class="art-layer" data-k="0.16" aria-hidden="true"><i class="bead b1"></i><i class="bead b2"></i><i class="bead b3"></i></div>
+          <a class="next-slot" href="#booking" data-next-slot>
+            <small data-i18n="nextLabel">Ближайшее окно · пример</small>
+            <strong data-next-time>10:30</strong>
+            <span data-next-doc>Айлин Сапарова</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section services" id="services">
+        <div class="wrap">
+          <div class="head reveal"><h2 data-i18n="servicesTitle">С чем <em>помочь?</em></h2><p data-i18n="servicesLead">Нажмите на услугу, и она сразу попадёт в запись. Цены — условный пример.</p></div>
+          <div class="needs reveal"><p data-i18n="needsTitle">Не знаете, что выбрать?</p><div data-needs></div></div>
+          <ul class="service-list" data-services></ul>
+        </div>
+      </section>
+
+      <section class="section doctors wrap" id="doctors">
+        <div class="head reveal"><h2 data-i18n="doctorsTitle">Врач, которому<br><em>спокойно доверять</em></h2><p data-i18n="doctorsLead">Персонажи вымышлены и нарисованы для демо. На настоящем сайте здесь фото и документы врачей.</p></div>
+        <ul class="doctor-list" data-doctors></ul>
+      </section>
+
+      <section class="section booking" id="booking">
+        <div class="wrap">
+          <div class="head light reveal"><h2 data-i18n="bookTitle">Запись за <em>три выбора</em></h2><p data-i18n="bookLead">Телефон и имя не нужны: это демонстрация, данные никуда не уходят.</p></div>
+          <div class="book">
+            <div class="book-form reveal">
+              <fieldset><legend data-i18n="stepService">Услуга</legend><div class="opts" data-opt-services></div></fieldset>
+              <fieldset><legend data-i18n="stepDoctor">Врач</legend><div class="opts opts-doc" data-opt-doctors></div></fieldset>
+              <fieldset><legend data-i18n="stepTime">День и время</legend>
+                <div class="days" data-days></div>
+                <div class="times" data-times></div>
+              </fieldset>
+            </div>
+            <aside class="ticket-wrap reveal" style="--d:120ms">
+              <div class="ticket" data-ticket>
+                <div class="ticket-main">
+                  <p class="ticket-brand"><span class="brand"><i aria-hidden="true"></i>perlamo</span><span data-i18n="ticketLabel">талон на приём</span></p>
+                  <p class="ticket-date"><b data-t-day>—</b><span><span data-t-month></span><br><strong data-t-time></strong></span></p>
+                  <dl><div><dt data-i18n="stepService">Услуга</dt><dd data-t-service></dd></div><div><dt data-i18n="stepDoctor">Врач</dt><dd data-t-doctor></dd></div></dl>
+                  <span class="stamp" aria-hidden="true" data-i18n="stamp">демо<br>запись</span>
+                </div>
+                <div class="ticket-stub">
+                  <p><span data-t-dur></span><strong data-t-price></strong></p>
+                  <button class="button button-wine" type="button" data-confirm></button>
+                  <div class="after" data-after hidden><button class="text-link" type="button" data-move data-i18n="move">Перенести</button><button class="text-link" type="button" data-cancel data-i18n="cancel">Отменить запись</button></div>
+                </div>
+              </div>
+              <p class="ticket-note" role="status" aria-live="polite" data-note></p>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="section clinic wrap" id="clinic">
+        <div class="head reveal"><h2 data-i18n="clinicTitle">А это видит <em>клиника</em></h2><p data-i18n="clinicLead">Запись встаёт в расписание сама. Администратор ничего не переписывает, а занятое окно сразу закрывается на сайте.</p></div>
+        <div class="desk reveal">
+          <div class="desk-board">
+            <p class="desk-top"><span class="brand"><i aria-hidden="true"></i>perlamo</span><strong data-board-day></strong></p>
+            <table data-board></table>
+            <p class="desk-note" data-i18n="clinicNote">Остальные записи — условный пример.</p>
+          </div>
+          <div class="desk-side">
+            <section><h3 data-i18n="feedTitle">Уведомления администратору</h3><ul class="feed" data-feed aria-live="polite"></ul></section>
+            <section class="remind" data-remind hidden><h3 data-i18n="remindTitle">Напоминание пациенту</h3><p class="bubble" data-remind-text></p><small data-remind-when></small></section>
+          </div>
+        </div>
+      </section>
+
+      <a class="tg-app wrap reveal" href="../dental-app/">
+        <span><strong data-i18n="tgT">Та же запись, но <em>внутри Telegram</em></strong><small data-i18n="tgD">Покажите больной зуб на карте и запишитесь, не выходя из чата.</small><b><span data-i18n="tgB">Открыть приложение</span> <i aria-hidden="true">→</i></b></span>
+        <svg viewBox="0 0 360 216" aria-hidden="true" data-arch></svg>
+      </a>
+
+      <section class="section visit wrap" id="visit">
+        <div class="visit-head reveal"><h2 data-i18n="visitTitle">Вы всегда знаете, <em>что дальше</em></h2><p data-i18n="visitLead">Страшно, когда непонятно. Поэтому каждый шаг визита описан заранее.</p></div>
+        <ol class="visit-steps">
+          <li class="reveal"><h3 data-i18n="v1t">Сначала разговор</h3><p data-i18n="v1d">Врач слушает, что беспокоит, и только потом смотрит. Инструменты остаются на столе.</p></li>
+          <li class="reveal"><h3 data-i18n="v2t">Снимок и план на экране</h3><p data-i18n="v2d">Показываем, что видно, и объясняем варианты простыми словами.</p></li>
+          <li class="reveal"><h3 data-i18n="v3t">Цена до начала</h3><p data-i18n="v3d">Стоимость называем до лечения. Вы решаете, начинать сегодня или подумать.</p></li>
+          <li class="reveal"><h3 data-i18n="v4t">Лечение с паузами</h3><p data-i18n="v4d">Поднимите руку, и врач остановится. Столько раз, сколько нужно.</p></li>
+        </ol>
+      </section>
+
+      <section class="place wrap" id="place">
+        <div class="place-map" aria-hidden="true">
+          <svg viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice"><rect width="640" height="460" fill="#ecdcd5"/><g fill="#f7ece6"><path d="M-20 20h170v110H-20zM190 20h150v110H190zM380 20h120v110H380zM540 20h130v110H540zM-20 172h170v124H-20zM380 172h120v124H380zM540 172h130v124H540zM-20 338h170v140H-20zM190 338h150v140H190zM380 338h290v140H380z"/></g><path d="M190 172h150v124H190z" fill="#c9d6c6"/><g fill="#a9bfa9"><circle cx="222" cy="206" r="15"/><circle cx="262" cy="196" r="11"/><circle cx="305" cy="214" r="17"/><circle cx="232" cy="258" r="13"/><circle cx="290" cy="264" r="15"/></g><g fill="#e3cdc6"><path d="M20 44h60v60H20zM210 44h50v36h-50zM284 60h40v50h-40zM400 44h80v30h-80zM562 50h60v60h-60zM10 196h50v70H10zM84 196h46v40H84zM562 196h60v76h-60zM24 362h90v50H24zM210 362h110v40H210zM560 366h70v60h-70z"/></g><path d="M400 196h80v76h-80z" fill="#4a1730"/><path class="way" d="M170 470V317H362V152H440V190" fill="none" stroke="#a8452f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" pathLength="100"/><circle cx="440" cy="234" r="26" fill="#fff4ec" opacity=".28"/><circle cx="440" cy="234" r="17" fill="url(#pearl)"/></svg>
+        </div>
+        <div class="place-info reveal">
+          <p class="open-now" data-open></p>
+          <h2 data-i18n="placeTitle">Нас легко <em>найти</em></h2>
+          <p class="addr"><strong data-i18n="placeAddr">ул. Жемчужная, 12</strong><small data-i18n="placeFake">Адрес вымышлен, карта нарисована.</small></p>
+          <dl><div><dt data-i18n="hoursT">Понедельник – суббота</dt><dd data-i18n="hoursD">09:00 – 20:00, воскресенье выходной</dd></div><div><dt data-i18n="entryT">Вход</dt><dd data-i18n="entryD">Со двора, 2 этаж, есть лифт</dd></div><div><dt data-i18n="parkT">Парковка</dt><dd data-i18n="parkD">У дома, для пациентов бесплатно</dd></div></dl>
+        </div>
+      </section>
+
+      <section class="section faq wrap" id="faq">
+        <h2 class="reveal" data-i18n="faqTitle">Коротко <em>о важном</em></h2>
+        <div class="faq-list reveal">
+          <details class="faq-item"><summary data-i18n="q1">Это настоящая клиника?</summary><p data-i18n="a1">Нет. Perlamo придумана, чтобы показать, как может работать сайт стоматологии с онлайн-записью. Врачи, расписание и цены вымышлены.</p></details>
+          <details class="faq-item"><summary data-i18n="q2">Запись куда-то отправляется?</summary><p data-i18n="a2">Нет. Всё происходит в вашем браузере и исчезает после перезагрузки страницы.</p></details>
+          <details class="faq-item"><summary data-i18n="q3">А на настоящем сайте?</summary><p data-i18n="a3">Запись можно передавать администратору в мессенджер или в программу клиники. Способ зависит от того, чем клиника уже пользуется.</p></details>
+        </div>
+      </section>
+
+      <section class="closing wrap reveal"><p data-i18n="closing">Осталось только <em>выбрать время</em></p><a class="button button-pearl" href="#booking"><span data-i18n="cta">Записаться</span><span class="arr" aria-hidden="true">→</span></a></section>
+      <aside class="made wrap"><div><strong data-i18n="madeT">Нужен такой сайт для вашей клиники?</strong><p data-i18n="madeD">Демо сделала студия Qadam Digital. Настроим под ваши услуги, врачей и расписание.</p></div><a class="button" data-home href="../../#contact"><span data-i18n="madeB">Обсудить проект</span><span class="arr" aria-hidden="true">→</span></a></aside>
+    </main>
+
+    <footer class="site-footer wrap">
+      <span class="brand"><i aria-hidden="true"></i>perlamo</span>
+      <p data-i18n="footer">Вымышленная клиника. Демонстрационный проект Qadam Digital, 2026. Медицинские услуги не оказываются.</p>
+      <a class="text-link" href="#top" data-i18n="toTop">Наверх</a>
+    </footer>
+    <a class="book-bar button button-wine" href="#booking"><span data-i18n="cta">Записаться</span><span class="arr" aria-hidden="true">→</span></a>
+  </body>
+</html>
