@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <!-- Демо START из Inm-xn/ba-portfolio (PR #1, коммит 99c2545), принято Codex. Дизайн без изменений; шрифты лежат рядом (fonts/), Google не используется.
+         noindex — пока не индексируется и основной сайт; при запуске на своём домене tools/build-public.mjs убирает его вместе с сайтом. -->
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f2eb">
+    <meta name="description" content="Qadam — демонстрационный проект центра подготовки к ЕНТ в Алматы. Выберите предметы и посмотрите форматы занятий.">
+    <title>Qadam — подготовка к ЕНТ с ясным планом</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23f5f2eb'/%3E%3Cg transform='skewX(-25) translate(14 0)'%3E%3Crect x='3' y='17' width='5' height='9' rx='1' fill='%23214533'/%3E%3Crect x='10' y='11' width='5' height='15' rx='1' fill='%23214533'/%3E%3Crect x='17' y='5' width='5' height='21' rx='1' fill='%23e8895e'/%3E%3C/g%3E%3C/svg%3E">
+    <link rel="stylesheet" href="styles.css">
+    <script>document.documentElement.classList.add("js");</script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skip">Перейти к содержимому</a>
+    <header class="site-header">
+      <div class="header-inner wrap">
+        <a class="brand" href="#top" aria-label="Qadam — на главную">
+          <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span>qadam<span class="brand-period">.</span></span>
+        </a>
+        <nav class="main-nav" aria-label="Основная навигация">
+          <a href="#programs" data-i18n="navPrograms">Программы</a>
+          <a href="#formats" data-i18n="navFormats">Форматы</a>
+          <a href="#prices" data-i18n="navPrices">Стоимость</a>
+          <a href="#faq" data-i18n="navFaq">Вопросы</a>
+        </nav>
+        <div class="header-actions">
+          <button class="language-switch" type="button" aria-label="Переключить язык на казахский">ҚАЗ</button>
+          <a class="button button-dark header-cta" href="#trial" data-i18n="headerCta">Пробное занятие <span aria-hidden="true">↗</span></a>
+          <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Открыть меню">
+            <span></span><span></span>
+          </button>
+        </div>
+      </div>
+      <nav class="mobile-nav" id="mobile-nav" aria-label="Мобильная навигация" hidden>
+        <a href="#programs" data-i18n="navPrograms">Программы</a>
+        <a href="#formats" data-i18n="navFormats">Форматы</a>
+        <a href="#prices" data-i18n="navPrices">Стоимость</a>
+        <a href="#faq" data-i18n="navFaq">Вопросы</a>
+        <a href="#trial" data-i18n="headerCta">Пробное занятие</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero wrap" id="top">
+        <div class="hero-copy reveal">
+          <p class="demo-badge"><span class="demo-badge-tag" data-i18n="demoBadgeTag">ДЕМО</span><span data-i18n="demoBadge">Вымышленный центр · проект портфолио Qadam Digital</span></p>
+          <div class="eyebrow"><span class="eyebrow-dot"></span><span data-i18n="heroEyebrow">ПОДГОТОВКА К ЕНТ · АЛМАТЫ</span></div>
+          <h1 data-i18n="heroTitle">Твой следующий<br>шаг — <span>уже ближе.</span></h1>
+          <p class="hero-description" data-i18n="heroText">Подготовка к ЕНТ без хаоса: понятный маршрут, сильная база и регулярная практика в удобном темпе.</p>
+          <div class="hero-actions">
+            <a class="button button-dark button-large" href="#trial"><span data-i18n="heroCta">Выбрать предметы</span><span class="button-arrow" aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#programs"><span data-i18n="heroSecondary">Как это устроено</span><span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-footnote"><span class="tiny-star" aria-hidden="true">✳</span><span data-i18n="heroFootnote">Начни с пробного занятия — без обязательств</span></div>
+        </div>
+        <div class="hero-art reveal" data-parallax>
+          <div class="art-orbit orbit-one"></div>
+          <div class="art-orbit orbit-two"></div>
+          <div class="art-sun"></div>
+          <div class="art-grid" aria-hidden="true"></div>
+          <div class="art-card art-card-top"><span class="card-icon">↗</span><span data-i18n="artProgress">Твой прогресс</span><strong>+01 <small data-i18n="artStep">шаг</small></strong></div>
+          <div class="art-paper" aria-label="Абстрактная иллюстрация учебного плана">
+            <span class="paper-kicker" data-i18n="artPlan">ПЛАН НА НЕДЕЛЮ</span>
+            <div class="paper-line"><span>01</span><i></i><b></b></div>
+            <div class="paper-line"><span>02</span><i></i><b></b></div>
+            <div class="paper-line"><span>03</span><i></i><b></b></div>
+            <div class="paper-line"><span>04</span><i></i><b></b></div>
+            <div class="paper-stamp">Q.</div>
+          </div>
+          <div class="art-card art-card-bottom"><span class="live-dot"></span><span data-i18n="artFocus">Фокус на главном</span></div>
+          <span class="art-side-note" data-i18n="artSide">ЗНАНИЯ • РИТМ • РЕЗУЛЬТАТ</span>
+        </div>
+        <div class="hero-bottom">
+          <span data-i18n="heroLocation">АЛМАТЫ · ОНЛАЙН И ОФЛАЙН</span>
+          <span class="hero-bottom-center"><span class="scroll-line"></span><span data-i18n="scrollLabel">ПРОЛИСТАЙ ВНИЗ</span></span>
+          <span data-i18n="heroSeason">НАБОР НА НОВЫЙ ПОТОК</span>
+        </div>
+      </section>
+
+      <section class="intro-strip" aria-label="Подход Qadam">
+        <div class="wrap intro-inner">
+          <p data-i18n="introLead">Не просто готовимся к тесту.</p>
+          <p><span data-i18n="introText">Учимся двигаться к цели</span> <span class="intro-emphasis" data-i18n="introEmphasis">по шагам.</span></p>
+          <span class="intro-spark" aria-hidden="true">✳</span>
+        </div>
+      </section>
+
+      <section class="section programs-section wrap" id="programs">
+        <div class="section-heading reveal">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-number">01</span><span data-i18n="programsEyebrow">ПРОГРАММЫ</span></div>
+            <h2 data-i18n="programsTitle">Собери свою<br><span class="serif-accent">комбинацию.</span></h2>
+          </div>
+          <p class="section-intro" data-i18n="programsIntro">Выбирай профильные предметы — и выстраивай подготовку вокруг своей цели.</p>
+        </div>
+        <div class="subject-layout">
+          <div class="subject-grid" role="group" aria-label="Выберите профильные предметы">
+            <button class="subject-card is-selected" type="button" data-subject="math" aria-pressed="true"><span class="subject-index">01</span><span class="subject-symbol">∑</span><span class="subject-name" data-i18n="subjectMath">Математика</span><span class="subject-check" aria-hidden="true">✓</span></button>
+            <button class="subject-card" type="button" data-subject="physics" aria-pressed="false"><span class="subject-index">02</span><span class="subject-symbol">↗</span><span class="subject-name" data-i18n="subjectPhysics">Физика</span><span class="subject-check" aria-hidden="true">✓</span></button>
+            <button class="subject-card" type="button" data-subject="biology" aria-pressed="false"><span class="subject-index">03</span><span class="subject-symbol">⌁</span><span class="subject-name" data-i18n="subjectBiology">Биология</span><span class="subject-check" aria-hidden="true">✓</span></button>
+            <button class="subject-card" type="button" data-subject="chemistry" aria-pressed="false"><span class="subject-index">04</span><span class="subject-symbol">◌</span><span class="subject-name" data-i18n="subjectChemistry">Химия</span><span class="subject-check" aria-hidden="true">✓</span></button>
+            <button class="subject-card" type="button" data-subject="geography" aria-pressed="false"><span class="subject-index">05</span><span class="subject-symbol">⌖</span><span class="subject-name" data-i18n="subjectGeography">География</span><span class="subject-check" aria-hidden="true">✓</span></button>
+            <button class="subject-card" type="button" data-subject="history" aria-pressed="false"><span class="subject-index">06</span><span class="subject-symbol">◷</span><span class="subject-name" data-i18n="subjectHistory">История Казахстана</span><span class="subject-check" aria-hidden="true">✓</span></button>
+          </div>
+          <aside class="selection-card reveal">
+            <div class="selection-top"><span class="selection-label" data-i18n="selectionLabel">ТВОЙ ВЫБОР</span><span class="selection-count" aria-live="polite">01</span></div>
+            <div class="selection-rule"></div>
+            <div class="selection-subjects" aria-live="polite"></div>
+            <p class="selection-note" data-i18n="selectionNote">Отметь профильные предметы — поможем собрать комфортный план.</p>
+            <a class="button button-lime" href="#trial"><span data-i18n="selectionCta">Собрать план</span><span aria-hidden="true">↗</span></a>
+            <span class="selection-decoration" aria-hidden="true">q.</span>
+          </aside>
+        </div>
+      </section>
+
+      <section class="formats-section" id="formats">
+        <div class="wrap section formats-inner">
+          <div class="section-heading light-heading reveal">
+            <div>
+              <div class="eyebrow"><span class="eyebrow-number">02</span><span data-i18n="formatsEyebrow">ФОРМАТЫ</span></div>
+              <h2 data-i18n="formatsTitle">Твой ритм.<br><span class="serif-accent">Твой формат.</span></h2>
+            </div>
+            <p class="section-intro" data-i18n="formatsIntro">Выбирай то, что подходит именно тебе. Формат можно обсудить на пробном занятии.</p>
+          </div>
+          <div class="format-grid">
+            <article class="format-card format-featured reveal">
+              <span class="format-index">A / 01</span><span class="format-illustration illustration-group" aria-hidden="true"><i></i><i></i><i></i></span>
+              <div><h3 data-i18n="formatGroup">В небольшой группе</h3><p data-i18n="formatGroupText">Живое объяснение, общая динамика и практика вместе.</p></div><a href="#trial" class="format-link" data-i18n="formatLink">Подробнее <span aria-hidden="true">↗</span></a>
+            </article>
+            <article class="format-card reveal">
+              <span class="format-index">A / 02</span><span class="format-illustration illustration-one" aria-hidden="true"><i></i></span>
+              <div><h3 data-i18n="formatPersonal">Индивидуально</h3><p data-i18n="formatPersonalText">Персональный темп и внимание к твоим вопросам.</p></div><a href="#trial" class="format-link" data-i18n="formatLink">Подробнее <span aria-hidden="true">↗</span></a>
+            </article>
+            <article class="format-card reveal">
+              <span class="format-index">A / 03</span><span class="format-illustration illustration-online" aria-hidden="true"><i></i><b></b></span>
+              <div><h3 data-i18n="formatOnline">Онлайн</h3><p data-i18n="formatOnlineText">Подключайся из любого места и занимайся по расписанию.</p></div><a href="#trial" class="format-link" data-i18n="formatLink">Подробнее <span aria-hidden="true">↗</span></a>
+            </article>
+          </div>
+          <p class="format-footnote"><span aria-hidden="true">✳</span> <span data-i18n="formatFootnote">Форматы и расписание в этом проекте представлены как демонстрационные.</span></p>
+        </div>
+      </section>
+
+      <section class="section pricing-section wrap" id="prices">
+        <div class="section-heading reveal">
+          <div><div class="eyebrow"><span class="eyebrow-number">03</span><span data-i18n="pricesEyebrow">ТАРИФЫ</span></div><h2 data-i18n="pricesTitle">Понятно, что<br><span class="serif-accent">внутри.</span></h2></div>
+          <p class="section-intro" data-i18n="pricesIntro">Демонстрационные примеры для знакомства с форматами. Не являются публичной офертой.</p>
+        </div>
+        <div class="price-grid">
+          <article class="price-card reveal">
+            <div class="price-top"><span class="price-label" data-i18n="priceStartLabel">ПЕРВЫЙ ШАГ</span><span class="price-icon">↗</span></div>
+            <h3 data-i18n="priceStartTitle">Знакомство</h3><p class="price-description" data-i18n="priceStartText">Пробное занятие и примерный план подготовки.</p>
+            <div class="price-amount"><strong data-i18n="priceFree">Бесплатно</strong><span data-i18n="priceSingle">1 встреча</span></div>
+            <ul><li data-i18n="priceStartOne">Определим текущие темы</li><li data-i18n="priceStartTwo">Обсудим удобный формат</li></ul>
+            <a class="button button-outline" href="#trial"><span data-i18n="priceCta">Попробовать</span><span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="price-card price-card-main reveal">
+            <div class="price-top"><span class="price-label" data-i18n="priceCoreLabel">ПОПУЛЯРНЫЙ ФОРМАТ</span><span class="price-icon">✳</span></div>
+            <h3 data-i18n="priceCoreTitle">В группе</h3><p class="price-description" data-i18n="priceCoreText">Системные занятия и регулярная практика.</p>
+            <div class="price-amount"><strong data-i18n="priceCoreAmount">от 35 000 <small>₸</small></strong><span data-i18n="priceMonth">в месяц · пример</span></div>
+            <ul><li data-i18n="priceCoreOne">Занятия по расписанию</li><li data-i18n="priceCoreTwo">Разбор учебных тем</li><li data-i18n="priceCoreThree">Практические задания</li></ul>
+            <a class="button button-dark" href="#trial"><span data-i18n="priceCta">Попробовать</span><span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="price-card reveal">
+            <div class="price-top"><span class="price-label" data-i18n="pricePlusLabel">БОЛЬШЕ ВНИМАНИЯ</span><span class="price-icon">＋</span></div>
+            <h3 data-i18n="pricePlusTitle">Индивидуально</h3><p class="price-description" data-i18n="pricePlusText">Персональный формат с гибким темпом.</p>
+            <div class="price-amount"><strong data-i18n="pricePlusAmount">от 6 000 <small>₸</small></strong><span data-i18n="priceLesson">за занятие · пример</span></div>
+            <ul><li data-i18n="pricePlusOne">Темы под твой запрос</li><li data-i18n="pricePlusTwo">Больше времени на вопросы</li></ul>
+            <a class="button button-outline" href="#trial"><span data-i18n="priceCta">Попробовать</span><span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+        <p class="price-disclaimer" data-i18n="priceDisclaimer">Цены — условные демонстрационные значения. Реальное расписание, доступность мест и стоимость необходимо уточнять у центра.</p>
+      </section>
+
+      <section class="trial-section" id="trial">
+        <div class="wrap trial-layout">
+          <div class="trial-copy reveal">
+            <div class="eyebrow"><span class="eyebrow-number">04</span><span data-i18n="trialEyebrow">ПРОБНОЕ ЗАНЯТИЕ</span></div>
+            <h2 data-i18n="trialTitle">Начнём с<br><span class="serif-accent">одного шага?</span></h2>
+            <p data-i18n="trialText">Выбери предметы и предпочтительный формат. Это демонстрационная форма — данные никуда не отправляются.</p>
+            <div class="trial-callout"><span aria-hidden="true">✳</span><span data-i18n="trialCallout">Без телефона, почты и лишних полей.</span></div>
+          </div>
+          <form class="trial-form reveal">
+            <div class="form-heading"><span data-i18n="formTitle">ТВОЙ ПЛАН ЗАНЯТИЯ</span><span class="form-step">01 — 02</span></div>
+            <fieldset>
+              <legend data-i18n="formSubjectLabel">Какие предметы интересуют?</legend>
+              <div class="form-subjects">
+                <label><input type="checkbox" name="trial-subject" value="math" checked><span data-i18n="subjectMath">Математика</span></label>
+                <label><input type="checkbox" name="trial-subject" value="physics"><span data-i18n="subjectPhysics">Физика</span></label>
+                <label><input type="checkbox" name="trial-subject" value="biology"><span data-i18n="subjectBiology">Биология</span></label>
+                <label><input type="checkbox" name="trial-subject" value="chemistry"><span data-i18n="subjectChemistry">Химия</span></label>
+                <label><input type="checkbox" name="trial-subject" value="geography"><span data-i18n="subjectGeography">География</span></label>
+                <label><input type="checkbox" name="trial-subject" value="history"><span data-i18n="subjectHistory">История Казахстана</span></label>
+              </div>
+            </fieldset>
+            <fieldset class="format-fieldset">
+              <legend data-i18n="formFormatLabel">Какой формат посмотреть?</legend>
+              <div class="radio-options">
+                <label><input type="radio" name="trial-format" value="group" checked><span data-i18n="formatGroup">В небольшой группе</span></label>
+                <label><input type="radio" name="trial-format" value="personal"><span data-i18n="formatPersonal">Индивидуально</span></label>
+                <label><input type="radio" name="trial-format" value="online"><span data-i18n="formatOnline">Онлайн</span></label>
+              </div>
+            </fieldset>
+            <button class="button button-lime form-submit" type="submit"><span data-i18n="formSubmit">Посмотреть демо-план</span><span aria-hidden="true">↗</span></button>
+            <p class="form-privacy" data-i18n="formPrivacy">Без отправки данных · только демонстрация интерфейса</p>
+            <div class="form-result" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </section>
+
+      <section class="section faq-section wrap" id="faq">
+        <div class="section-heading reveal">
+          <div><div class="eyebrow"><span class="eyebrow-number">05</span><span data-i18n="faqEyebrow">ВОПРОСЫ</span></div><h2 data-i18n="faqTitle">Коротко<br>и <span class="serif-accent">по делу.</span></h2></div>
+          <p class="section-intro" data-i18n="faqIntro">Основное о подготовке и демонстрационном формате сайта.</p>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item reveal"><summary data-i18n="faqQ1">Что такое Qadam?</summary><p data-i18n="faqA1">Qadam — вымышленный образовательный центр, созданный для демонстрации возможностей сайта. Это не реальная организация.</p></details>
+          <details class="faq-item reveal"><summary data-i18n="faqQ2">Можно ли выбрать несколько предметов?</summary><p data-i18n="faqA2">Да. Отметь нужные предметы в интерактивном блоке, чтобы увидеть свой выбор и пример маршрута.</p></details>
+          <details class="faq-item reveal"><summary data-i18n="faqQ3">Форма отправляет заявку?</summary><p data-i18n="faqA3">Нет. Форма работает только в демо-режиме: не запрашивает контакты, не передаёт и не сохраняет введённые данные.</p></details>
+          <details class="faq-item reveal"><summary data-i18n="faqQ4">Указанные цены настоящие?</summary><p data-i18n="faqA4">Нет. Все цены и форматы приведены только как примеры и не являются предложением реальных услуг.</p></details>
+        </div>
+      </section>
+
+      <section class="closing-banner wrap reveal">
+        <div class="closing-copy"><span class="closing-star" aria-hidden="true">✳</span><p data-i18n="closingText">Большие цели начинаются<br>с понятного первого шага.</p></div>
+        <a class="button button-dark" href="#trial"><span data-i18n="closingCta">Сделать этот шаг</span><span aria-hidden="true">↗</span></a>
+        <span class="closing-ring" aria-hidden="true"></span>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-main">
+        <a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span><span>qadam<span class="brand-period">.</span></span></a>
+        <p class="demo-label" data-i18n="demoLabel">ДЕМОНСТРАЦИОННЫЙ ПРОЕКТ<br>QADAM DIGITAL</p>
+        <a class="back-top" href="#top"><span data-i18n="backTop">Наверх</span> <span aria-hidden="true">↑</span></a>
+      </div>
+      <div class="wrap footer-bottom"><span>© Qadam · <span data-i18n="footerYear">2026</span></span><span data-i18n="footerNotice">Вымышленный образовательный проект · Алматы</span><span data-i18n="footerDemo">Не является действующим учебным центром</span></div>
+    </footer>
+  </body>
+</html>
