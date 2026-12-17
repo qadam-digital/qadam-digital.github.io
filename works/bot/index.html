@@ -9,7 +9,7 @@
     <meta name="description" content="Демонстрация Telegram-бота для заявок: клиент отвечает на четыре вопроса, владелец вымышленной мастерской сразу получает готовую заявку.">
     <title>Бот заявок для мастерской «Тоғыз Тақтай» · демо</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%2310163a'/%3E%3Cpath d='M8 9h16v3H8zM8 14.5h16v3H8zM8 20h9v3H8z' fill='%23eceffa'/%3E%3Ccircle cx='22.5' cy='21.5' r='3' fill='%23ffb62e'/%3E%3C/svg%3E">
-    <link rel="preload" href="fonts/manrope-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../fonts/onest.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="styles.css">
     <script>document.documentElement.classList.add("js");</script>
     <script src="app.js" defer></script>
@@ -41,7 +41,7 @@
     <main id="main">
       <section class="hero wrap" id="top" data-scene>
         <div class="hero-copy">
-          <p class="demo-badge rise"><span class="demo-badge-tag" data-i18n="demoTag">ДЕМО</span><span data-i18n="demoText">Вымышленная мастерская · портфолио Qadam Digital</span></p>
+          <p class="demo-badge rise"><span class="demo-badge-tag" data-i18n="demoTag">ДЕМО</span><span data-i18n="demoText">Вымышленная мастерская</span></p>
           <h1 class="rise" style="--d:80ms" data-i18n="heroTitle">Клиент написал.<br>Заявка <em>уже у вас</em></h1>
           <p class="hero-text rise" style="--d:160ms" data-i18n="heroText">Telegram-бот сам расспросит клиента и пришлёт владельцу готовую карточку. Отвечайте за клиента в телефоне или посмотрите весь путь целиком.</p>
           <div class="niches rise" style="--d:220ms" role="group" aria-labelledby="niche-t"><p id="niche-t" data-i18n="nicheT">Примерьте на свой бизнес</p><div><button type="button" data-niche="wood" aria-pressed="true" data-i18n="n_wood">Мебель</button><button type="button" data-niche="salon" aria-pressed="false" data-i18n="n_salon">Салон</button><button type="button" data-niche="auto" aria-pressed="false" data-i18n="n_auto">Автосервис</button><button type="button" data-niche="edu" aria-pressed="false" data-i18n="n_edu">Учебный центр</button></div></div>
@@ -97,7 +97,7 @@
           <div class="journal-head reveal"><h2 data-i18n="jTitle">И ни одна <em>не&nbsp;потеряется</em></h2><p data-i18n="jLead">Каждая заявка встаёт на доску. Двигайте карточки дальше: клиент получит сообщение, а сводка владельца пересчитается сама.</p></div>
           <div class="office reveal">
             <div class="kanban" data-kanban></div>
-            <aside class="summary"><small data-i18n="sumCap">21:00, сообщение владельцу</small><p data-sum aria-live="polite"></p><small data-i18n="boardNote">Заявки 24, 25 и 26 — условный пример.</small></aside>
+            <aside class="summary"><small data-i18n="sumCap">В 21:00 владельцу придёт такое сообщение</small><p data-sum aria-live="polite"></p><small data-i18n="boardNote">Заявки 24, 25 и 26 — условный пример.</small></aside>
           </div>
         </div>
       </section>

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <!-- Демо портфолио Qadam Digital: сверка оплат с заказами. Пример вымышлен, файлы посетителя обрабатываются только в браузере. -->
+    <meta name="robots" content="noindex, nofollow">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; form-action 'none'">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f4f4f1">
+    <meta name="description" content="Демонстрация: сверка банковской выписки с заказами прямо в браузере.">
+    <title>Тиын — сверка оплат и заказов · демо</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%23141414'/%3E%3Cpath d='M9 10h14M9 14h14M16 14v10' stroke='%23ffe23d' stroke-width='3'/%3E%3C/svg%3E">
+    <link rel="preload" href="../fonts/onest.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#work" data-t="skip"></a>
+    <header class="top">
+      <a class="brand" href="./"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16"/><path d="M9 10h14M9 14h14M16 14v10"/></svg>тиын</a>
+      <section class="demo-box" id="demo-box" data-demo-box hidden><div data-guide></div></section>
+      <button class="demo" type="button" data-demo-open aria-expanded="false" aria-controls="demo-box"><b data-t="demo"></b><span data-t="fake"></span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5L6 8l3.5-3.5"/></svg></button>
+      <button class="lang" type="button" data-lang></button>
+    </header>
+    <main>
+      <div class="intro">
+        <div class="say"><h1 data-t="h1"></h1><p class="lead" data-t="lead"></p></div>
+        <div class="sheets"><section class="sheet" data-sheet="pay"></section><section class="sheet" data-sheet="ord"></section></div>
+        <p class="safe" data-t="safe"></p><button class="text" type="button" data-sample data-t="back"></button>
+        <p class="bad" data-err role="alert"></p>
+      </div>
+      <section class="work" id="work" data-work>
+        <div class="sum"><div><p class="total" data-total aria-live="polite"></p><div class="bar" data-bar aria-hidden="true"></div><div class="keys" data-keys></div></div><div class="graph"><h2 data-t="g_days"></h2><div class="cols-x" data-graph></div></div></div>
+        <div class="tabs" role="group" data-tabs></div>
+        <div class="tune"><div class="step"><span data-t="days"></span><button type="button" data-set="days:-1" data-key="dm">−</button><b data-days></b><button type="button" data-set="days:1" data-key="dp">+</button></div><div class="step"><span data-t="fee"></span><button type="button" data-set="fee:-5" data-key="fm">−</button><b data-fee></b><button type="button" data-set="fee:5" data-key="fp">+</button></div><button class="btn dark" type="button" data-save data-t="save"></button></div>
+        <button class="only" type="button" data-date="" data-only hidden></button>
+        <div class="heads" aria-hidden="true"><span data-t="pay"></span><span></span><span data-t="ord"></span></div>
+        <ul class="pairs" data-pairs></ul>
+        <button class="btn" type="button" data-more data-t="more_rows" hidden></button>
+        <section class="out" data-out hidden></section>
+        <div class="toast mode" role="status"><span data-hint></span><button type="button" data-cancel data-t="cancel"></button></div>
+        <div class="toast" role="status" data-toast><button type="button" data-back></button></div>
+      </section>
+    </main>
+    <footer class="foot"><p data-t="foot"></p><a data-home><span data-t="want"></span> <b>Qadam Digital →</b></a></footer>
+    <noscript><p style="padding:24px">Это демонстрация сверки: для работы нужен JavaScript.</p></noscript>
+  </body>
+</html>

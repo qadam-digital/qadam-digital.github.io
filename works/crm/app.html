@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <!-- Демо портфолио Qadam Digital: CRM вымышленного сервисного центра. Данные условные и хранятся только в браузере посетителя. -->
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#12302e">
+    <meta name="description" content="Демонстрационная CRM вымышленного сервисного центра: заявки, правила, склад и отчёт.">
+    <title>Қайта — CRM сервисного центра · демо</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2312302e'/%3E%3Cpath d='M8 12l5-5h11v18H8z' fill='%23f2dfb6'/%3E%3Ccircle cx='14' cy='12.5' r='2' fill='%2312302e'/%3E%3C/svg%3E">
+    <link rel="preload" href="../fonts/onest.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="app.js"></script>
+  </head>
+  <body class="railed">
+    <a class="skip" href="#view" data-t="skip"></a>
+    <header class="top">
+      <a class="brand" href="./"><svg viewBox="0 0 30 34" aria-hidden="true"><path d="M2 10L10 2h18v30H2z"/><circle cx="11" cy="11" r="2.6"/></svg>Қайта</a>
+      <button class="demo" type="button" data-demo-open aria-expanded="false" aria-controls="demo-box"><b data-t="demo"></b><span data-t="fake"></span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5L6 8l3.5-3.5"/></svg></button>
+      <button class="lang" type="button" data-lang></button>
+      <nav class="nav" data-tabs></nav>
+      <section class="demo-box" id="demo-box" data-demo-box hidden>
+        <div data-guide></div>
+        <div class="clock" role="group" aria-labelledby="clock-l"><span id="clock-l" data-t="clock"></span><time data-now></time><button type="button" data-tick="60">+1 <span data-t="u_h"></span></button><button type="button" data-tick="1440">+1 <span data-t="u_day"></span></button></div>
+        <button class="again" type="button" data-reset><span data-t="reset"></span></button>
+      </section>
+    </header>
+    <main id="view" tabindex="-1">
+      <div class="lead" data-lead><h1 data-t="h1"></h1><div data-pulse></div><button class="btn hot" type="button" data-new><span data-t="intake"></span></button></div>
+      <p class="live-lead" data-t="lead" hidden></p>
+      <section class="todo" data-tasks hidden></section>
+      <section data-view></section>
+      <section class="log" data-feed></section>
+      <footer class="foot"><p data-t="foot"></p><a data-home><span data-t="want"></span> <b>Qadam Digital →</b></a></footer>
+    </main>
+    <dialog class="card" data-card></dialog>
+    <dialog class="intake" data-intake></dialog>
+    <div class="toast" data-toast role="status"><button type="button" data-undo></button></div>
+    <noscript><p style="padding:24px">Это демонстрация CRM: для работы нужен JavaScript.</p></noscript>
+  </body>
+</html>
